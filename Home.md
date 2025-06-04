@@ -2,7 +2,7 @@
 
 <div align="center">
     <a href="https://github.com/Harry-Hopkinson/R6-No-Recoil/releases/latest">
-        <img src="https://raw.githubusercontent.com/Harry-Hopkinson/R6-No-Recoil/master/website/public/image.png" alt="App Preview" width="600px">
+        <img src="https://raw.githubusercontent.com/Harry-Hopkinson/R6-No-Recoil/master/website/public/image.png" alt="App Preview" width="900px">
     </a>
 </div>
 
