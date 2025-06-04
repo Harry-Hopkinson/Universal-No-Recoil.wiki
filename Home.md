@@ -1,4 +1,4 @@
-# 🎯 Recoil Compensation Tool
+# 🎯 R6 No Recoil Tool.
 
 <div align="center">
     <a href="https://github.com/Harry-Hopkinson/R6-No-Recoil/releases/latest">
