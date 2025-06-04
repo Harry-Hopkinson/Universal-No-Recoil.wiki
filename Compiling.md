@@ -4,7 +4,7 @@ This guide outlines how to build the Recoil Compensation Tool from source using 
 
 ---
 
-## 📦 Recommended Build System: MSYS2 + MinGW
+## 📦 MSYS2 + MinGW
 
 ### ✅ Step 1: Install MSYS2
 
@@ -36,7 +36,7 @@ This will create the final `.exe` inside the `build/` folder.
 
 ---
 
-## 🧱 Alternative: Building with Microsoft Visual Studio (MSVC)
+## 🧱 Microsoft Visual Studio (MSVC)
 
 You can also build the tool with **Visual Studio 2022 or later** using the native Windows toolchain.
 
