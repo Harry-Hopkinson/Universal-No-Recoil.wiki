@@ -1,5 +1,11 @@
 # 🎯 Recoil Compensation Tool
 
+<div align="center">
+    <a href="https://github.com/Harry-Hopkinson/R6-No-Recoil/releases/latest">
+        <img src="https://raw.githubusercontent.com/Harry-Hopkinson/R6-No-Recoil/master/website/public/image.png" alt="App Preview" width="600px">
+    </a>
+</div>
+
 Welcome to the official wiki for the **Recoil Compensation Tool** — a lightweight and highly configurable utility to assist with recoil control in FPS games.
 
 This tool simulates realistic aim correction by allowing customisable **vertical and horizontal recoil**, along with **optional randomness (jitter)** for more natural movement.
