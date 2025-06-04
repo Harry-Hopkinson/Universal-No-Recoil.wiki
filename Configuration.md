@@ -1,13 +1,6 @@
 # ⚙️ Configuration Guide
 
-All settings are stored in `Config.toml`. It is generated automatically on first launch.
-
----
-
-## 📁 Config File Location
-
-- Linux: `~/.config/recoil-tool/Config.toml`
-- Windows: `%APPDATA%\\recoil-tool\\Config.toml`
+All settings are stored in `Config.toml`. It is generated automatically on first launch and stored in the directory of the executable.
 
 ---
 
