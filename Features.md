@@ -11,22 +11,22 @@ The Recoil Compensation Tool offers powerful yet simple features to make recoil 
 Mode = 1
 Enabled = true
 
-# ↕️ Vertical recoil amounts for each preset
+# Vertical recoil amounts for each preset
 LowSensVertical = 2
 MediumSensVertical = 3
 HighSensVertical = 4
 UltraSensVertical = 5
 
-# ↔️ Horizontal recoil amounts for each preset
+# Horizontal recoil amounts for each preset
 LowSensHorizontal = 0
 MediumSensHorizontal = 0
 HighSensHorizontal = 0
 UltraSensHorizontal = 0
 
-# 🖱️ Toggle Key (e.g. 20 = CAPS LOCK)
+# Toggle Key (e.g. 20 = CAPS LOCK)
 ToggleKey = 20
 
-# 🌑 Dark Theme
+# Dark Theme
 [UI]
 DarkTheme = true
 ```
@@ -43,7 +43,7 @@ Each mode can have separate vertical and horizontal recoil values set in `Config
 
 ---
 
-## Vertical Recoil
+## ↕️ Vertical Recoil
 
 Simulates mouse movement downwards per frame. Each mode has its own `Vertical` sensitivity setting.
 
@@ -54,7 +54,7 @@ HighSensVertical = 5
 ```
 ---
 
-## Horizontal Recoil
+## ↔️ Horizontal Recoil
 
 Simulates side-to-side compensation for more advanced spray patterns.
 
@@ -67,14 +67,14 @@ Horizontal recoil alternates left and right per tick to avoid robotic-looking mo
 
 ---
 
-## Random Jitter
+## 🎲 Random Jitter
 
 Small random offsets are added to both axes to improve realism.  
 Jitter is **only applied if horizontal recoil is non-zero**.
 
 ---
 
-## Toggle Key
+## 🖱️ Toggle Key
 
 Choose a key (e.g., CAPS LOCK = 20) to toggle recoil on or off.
 ```toml
@@ -82,7 +82,7 @@ ToggleKey = 20
 ```
 ---
 
-## Dark Theme
+## 🌑 Dark Theme
 
 Enable dark mode for the UI:
 ```toml
