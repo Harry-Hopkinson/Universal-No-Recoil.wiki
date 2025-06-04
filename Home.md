@@ -24,4 +24,3 @@ See the [Features](./Features) page for more details.
 - [Features](./Features)
 - [Compiling](./Compiling)
 - [Config Guide](./Configuration)
-- [Troubleshooting](./Troubleshooting)
