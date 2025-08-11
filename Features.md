@@ -25,10 +25,6 @@ UltraSensHorizontal = 0
 
 # Toggle Key (e.g. 20 = CAPS LOCK)
 ToggleKey = 20
-
-# Dark Theme
-[UI]
-DarkTheme = true
 ```
 
 ## Recoil Modes
@@ -81,11 +77,3 @@ Choose a key (e.g., CAPS LOCK = 20) to toggle recoil on or off.
 ToggleKey = 20
 ```
 ---
-
-## 🌑 Dark Theme
-
-Enable dark mode for the UI:
-```toml
-[UI]
-DarkTheme = true
-```
