@@ -1,10 +1,10 @@
-# ⚙️ Configuration Guide
+# Configuration Guide
 
 All settings are stored in `Config.toml`. It is generated automatically on first launch and stored in the directory of the executable.
 
 ---
 
-## 🧩 Example Config
+## Example Config
 
     [RecoilPresets]
     Mode = 1         # 0 = Low, 1 = Medium, 2 = High, 3 = Ultra
@@ -30,7 +30,7 @@ All settings are stored in `Config.toml`. It is generated automatically on first
 
 ---
 
-## 🔁 Switching Modes
+## Switching Modes
 
 Change `Mode` in the config to:
 
@@ -41,7 +41,7 @@ Change `Mode` in the config to:
 
 ---
 
-## 💡 Tips
+## Tips
 
 - Set `Enabled = false` to disable recoil entirely.
 - Horizontal recoil is optional; leave at `0` to disable it.
