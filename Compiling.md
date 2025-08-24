@@ -1,4 +1,4 @@
-# 🧱 Compiling the Tool
+# Compiling the Tool
 
 This guide outlines how to build the Recoil Compensation Tool from source using either **MSYS2 (MinGW)** or **Microsoft Visual Studio (MSVC)**.
 
