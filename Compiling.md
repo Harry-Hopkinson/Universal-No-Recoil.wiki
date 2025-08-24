@@ -4,28 +4,28 @@ This guide outlines how to build the Recoil Compensation Tool from source using 
 
 ---
 
-## 📦 MSYS2 + MinGW
+## MSYS2 + MinGW
 
-### ✅ Step 1: Install MSYS2
+### Step 1: Install MSYS2
 
 Download and install from:  
 🔗 https://www.msys2.org/
 
 Once installed, open **MSYS2 MinGW 64-bit** (not the UCRT or CLang variants).
 
-### 📥 Step 2: Update and Install Dependencies
+### Step 2: Update and Install Dependencies
 
     pacman -Syu
     pacman -S base-devel gcc cmake ninja git
 
 > These include the compiler, build tools, CMake, and Ninja.
 
-### 🔧 Step 3: Clone the Repository
+### Step 3: Clone the Repository
 
-    git clone https://github.com/Harry-Hopkinson/R6-No-Recoil.git
+    git clone --recurse-submodules https://github.com/Harry-Hopkinson/R6-No-Recoil.git
     cd R6-No-Recoil
 
-### 🛠️ Step 4: Configure and Build
+### Step 4: Configure and Build
 
     mkdir build
     cd build
@@ -36,31 +36,31 @@ This will create the final `.exe` inside the `build/` folder.
 
 ---
 
-## 🧱 Microsoft Visual Studio (MSVC)
+## Microsoft Visual Studio (MSVC)
 
 You can also build the tool with **Visual Studio 2022 or later** using the native Windows toolchain.
 
-### ✅ Step 1: Install Visual Studio
+### Step 1: Install Visual Studio
 
 Ensure the following workloads are installed:
 
 - Desktop development with C++
 - CMake tools for Windows
 
-### 📥 Step 2: Clone the Repository
+### Step 2: Clone the Repository
 
 Open a `Developer Command Prompt for VS` or PowerShell:
 
     git clone https://github.com/Harry-Hopkinson/R6-No-Recoil.git
     cd R6-No-Recoil
 
-### 🛠️ Step 3: Generate Build Files
+### Step 3: Generate Build Files
 
     mkdir build
     cd build
     cmake .. -G "Visual Studio 17 2022" -A x64
 
-### 🔨 Step 4: Build (Ninja version)
+### Step 4: Build (Ninja version)
 
     cmake --build . --config Release
 
@@ -72,7 +72,7 @@ Or, with Visual Studio:
 
 ---
 
-## 📁 Output
+## Output
 
 After building, the final `.exe` can be found in:
 
@@ -81,7 +81,7 @@ After building, the final `.exe` can be found in:
 
 ---
 
-## 🧪 Running the Tool
+## Running the Tool
 
 To run after compiling:
 
@@ -91,7 +91,7 @@ Or just double-click from File Explorer.
 
 ---
 
-## 💡 Notes
+## Notes
 
 - CMake 3.20+ recommended.
 - Ninja is faster and preferred for all builds.
