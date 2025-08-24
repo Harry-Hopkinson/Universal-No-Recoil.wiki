@@ -12,7 +12,7 @@ This tool simulates realistic aim correction by allowing customisable **vertical
 
 ---
 
-## 🧰 Key Features
+## Key Features
 
 - ✅ Per-mode vertical and horizontal recoil values (Low, Medium, High, Ultra)
 - ✅ Optional jitter for human-like spray patterns
@@ -25,7 +25,7 @@ See the [Features](./Features) page for more details.
 
 ---
 
-## 📌 Quick Links
+## Quick Links
 
 - [Features](./Features)
 - [Compiling](./Compiling)
