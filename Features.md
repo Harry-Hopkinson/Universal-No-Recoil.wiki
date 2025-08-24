@@ -1,10 +1,10 @@
-# 🛠️ Features
+# Features
 
 The Recoil Compensation Tool offers powerful yet simple features to make recoil handling feel more natural and effective.
 
 ---
 
-## ⚙️ Config Example
+## Config Example
 ```toml
 [RecoilPresets]
 # 0 = LOW, 1 = MEDIUM, 2 = HIGH, 3 = ULTRA
@@ -39,7 +39,7 @@ Each mode can have separate vertical and horizontal recoil values set in `Config
 
 ---
 
-## ↕️ Vertical Recoil
+## Vertical Recoil
 
 Simulates mouse movement downwards per frame. Each mode has its own `Vertical` sensitivity setting.
 
@@ -50,7 +50,7 @@ HighSensVertical = 5
 ```
 ---
 
-## ↔️ Horizontal Recoil
+## Horizontal Recoil
 
 Simulates side-to-side compensation for more advanced spray patterns.
 
@@ -63,14 +63,14 @@ Horizontal recoil alternates left and right per tick to avoid robotic-looking mo
 
 ---
 
-## 🎲 Random Jitter
+## Random Jitter
 
 Small random offsets are added to both axes to improve realism.  
 Jitter is **only applied if horizontal recoil is non-zero**.
 
 ---
 
-## 🖱️ Toggle Key
+## Toggle Key
 
 Choose a key (e.g., CAPS LOCK = 20) to toggle recoil on or off.
 ```toml
